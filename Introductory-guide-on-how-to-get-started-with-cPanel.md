@@ -2,4 +2,4 @@ What is cPanel? <br>
 What Can I Do in cPanel? <br>
 Is cPanel Free? <br>
 How Do I Log In to cPanel? <br>
-An example of cPanel Interface 
+An example of a cPanel Interface 
