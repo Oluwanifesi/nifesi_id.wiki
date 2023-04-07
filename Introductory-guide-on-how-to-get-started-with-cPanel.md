@@ -7,8 +7,8 @@ Is cPanel Free? <br>
 How Do I Log In to cPanel? <br>
 An example of a cPanel Interface 
 
-| Information  | Discription |
-| ------------ | -------------------------------- |
+| Command | Description |
+| --- | --- |
 | Content  | Content Cell  |
 | type  | Content Cell  |
 
