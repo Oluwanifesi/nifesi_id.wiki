@@ -12,3 +12,5 @@ An example of a cPanel Interface
 | Content  | List all new or modified files  |
 | type  | Show file differences that haven't been staged  |
 
+
+[Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
