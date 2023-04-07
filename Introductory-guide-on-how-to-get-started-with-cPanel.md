@@ -1,3 +1,4 @@
+
 # Beginner’s Guide to cPanel <br><br><br>
 
 What is cPanel? <br>
@@ -5,3 +6,9 @@ What Can I Do in cPanel? <br>
 Is cPanel Free? <br>
 How Do I Log In to cPanel? <br>
 An example of a cPanel Interface 
+
+| Information  | Discription |
+| ------------- | ------------- |
+| Content  | Content Cell  |
+| type  | Content Cell  |
+
