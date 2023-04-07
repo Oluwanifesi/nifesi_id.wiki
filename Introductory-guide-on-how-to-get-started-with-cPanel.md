@@ -1,4 +1,4 @@
-
+![cpanel](https://github.com/Oluwanifesi/nifesi_id/blob/main/CPanel_logo.svg.png)
 # Beginner’s Guide to cPanel <br><br><br>
 
 What is cPanel? <br>
