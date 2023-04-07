@@ -8,7 +8,7 @@ How Do I Log In to cPanel? <br>
 An example of a cPanel Interface 
 
 | Information  | Discription |
-| ------------- | ------------- |
+| ------------ | -------------------------------- |
 | Content  | Content Cell  |
 | type  | Content Cell  |
 
