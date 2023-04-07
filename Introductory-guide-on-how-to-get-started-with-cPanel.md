@@ -7,7 +7,7 @@ Is cPanel Free? <br>
 How Do I Log In to cPanel? <br>
 An example of a cPanel Interface 
 
-|[An image of a lady](https://github.com/Oluwanifesi/nifesi_id/blob/main/linkedin.jpeg)
+|[An image of a lady. ](https://github.com/Oluwanifesi/nifesi_id/blob/main/linkedin.jpeg)
 
 | Command | Description |
 | --- | --- |
