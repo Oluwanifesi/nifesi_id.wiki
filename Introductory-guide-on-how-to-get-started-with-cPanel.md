@@ -9,6 +9,6 @@ An example of a cPanel Interface
 
 | Command | Description |
 | --- | --- |
-| Content  | Content Cell  |
-| type  | Content Cell  |
+| Content  | List all new or modified files  |
+| type  | Show file differences that haven't been staged  |
 
