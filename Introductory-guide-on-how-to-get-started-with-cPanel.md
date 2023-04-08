@@ -1,6 +1,6 @@
 
 ![cpanel](https://github.com/Oluwanifesi/nifesi_id/blob/main/CPanel_logo.svg.png)
-# Beginner’s Guide to cPanel <br><br><br>
+# Getting Started with cPanel <br><br><br>
 
 
 What is cPanel? <br>
@@ -11,13 +11,22 @@ An example of a cPanel Interface
 
 
 # What is cPanel?
+cPanel is web hosting control panel software developed by cPanel, LLC. It provides a graphical interface and automation tools designed to simplify the process of hosting a website for the website owner or the "end user". 
+cPanel allows you to publish websites, manage domains, organize web files, create email accounts, and more.
 
-| Command | Description |
-| --- | --- |
-| Content  | List all new or modified files  |
-| type  | Show file differences that haven't been staged  |
+# What Can I Do in cPanel?
+Below are some actions you can do via cPanel:
+> Upload, Copy/Move, Create a new file/folder, Delete, Restore, Rename, Edit, Compress, Extract, and Change Permissions. (File Manager)
+> Create and manage database websites. (MySQL database)
+> Install software with only a few clicks. (Softaculous apps installer, Cloudflare, Setup Python, Select PHP Version)
+> Manage domain. (Zone editor, Addon domains, Subdomains, Redirects, Aliases)
+> Add edit and update DNS records.(A AAAA CAA CNAME DMARC MX SRV TXT)
+> Monitor metrics of your site and server. (Resource usage, Bandwidth, Raw Access, Visitor)
+> Configure extra security layers. (SSL/TLS, Let's Encrypt, IP Blocker, SSH Access, Two-Factor Authentication)
+> Create and manage mailing lists (Email Accounts, Forwarders, Autoresponders, Filtering spam, Track Delivery)
+> Activate various Advanced features. (Cron jobs, Litespeed Web Cache Manager, Terminal, Track DNS
+
 
 
 [Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
 
-> [![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=VID)
