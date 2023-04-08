@@ -6,7 +6,7 @@
 1. [What is cPanel](#What-is-cPanel)
 2. [What Can I Do in cPanel](#What-Can-I-Do-in-cPanel)
 3. [Is cPanel Free](#Is-cPanel-Free)
-4. [My topic subtitle](#How-Do-I-Log-In-to-cPanel)
+4. [How Do I Login to cPanel](#How-Do-I-Login-to-cPanel)
 5. [My topic subtitle](#An-example-of-a-cPanel-Interface)
  
 
