@@ -37,7 +37,7 @@ Once you are on the cPanel login screen<be>
 * Enter your password in the Password text box.
 * Click Log in. The cPanel Tools interface will appear.
 
-
+![cPanel login page](https://github.com/Oluwanifesi/nifesi_id/blob/main/cPanelLogin.webp)
 
 [Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
 
