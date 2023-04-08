@@ -5,7 +5,7 @@
 # Table of Contents
 1. [What is cPanel](#What-is-cPanel)
 2. [What Can I Do in cPanel](#What-Can-I-Do-in-cPanel)
-3. [My topic subtitle](#Is-cPanel-Free?)
+3. [Is cPanel Free](#Is-cPanel-Free)
 4. [My topic subtitle](#How-Do-I-Log-In-to-cPanel?)
 5. [My topic subtitle](#An-example-of-a-cPanel-Interface)
  
@@ -26,6 +26,9 @@ Below are some actions you can do via cPanel:<br>
 * Configure extra security layers. (SSL/TLS, Let's Encrypt, IP Blocker, SSH Access, Two-Factor Authentication)<br>
 * Create and manage mailing lists (Email Accounts, Forwarders, Autoresponders, Filtering spam, Track Delivery)<br>
 * Activate various Advanced features. (Cron jobs, Litespeed Web Cache Manager, Terminal, Track DNS
+
+# Is cPanel Free?
+cPanel is not free. However, after you have purchased a hosting plan from a hosting provider cPanel is included in your hosting plan at no extra cost
 
 
 
