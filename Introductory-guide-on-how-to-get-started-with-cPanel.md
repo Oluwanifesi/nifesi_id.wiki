@@ -15,15 +15,15 @@ cPanel allows you to publish websites, manage domains, organize web files, creat
 
 # What Can I Do in cPanel?
 Below are some actions you can do via cPanel:<br>
-> Upload, Copy/Move, Create a new file/folder, Delete, Restore, Rename, Edit, Compress, Extract, and Change Permissions. (File Manager)<br>
-> Create and manage database websites. (MySQL database)<br>
-> Install software with only a few clicks. (Softaculous apps installer, Cloudflare, Setup Python, Select PHP Version)<br>
-> Manage domain. (Zone editor, Addon domains, Subdomains, Redirects, Aliases)<br>
-> Add edit and update DNS records.(A AAAA CAA CNAME DMARC MX SRV TXT)<br>
-> Monitor metrics of your site and server. (Resource usage, Bandwidth, Raw Access, Visitor)<br>
-> Configure extra security layers. (SSL/TLS, Let's Encrypt, IP Blocker, SSH Access, Two-Factor Authentication)<br>
-> Create and manage mailing lists (Email Accounts, Forwarders, Autoresponders, Filtering spam, Track Delivery)<br>
-> Activate various Advanced features. (Cron jobs, Litespeed Web Cache Manager, Terminal, Track DNS
+* Upload, Copy/Move, Create a new file/folder, Delete, Restore, Rename, Edit, Compress, Extract, and Change Permissions. (File Manager)<br>
+* Create and manage database websites. (MySQL database)<br>
+* Install software with only a few clicks. (Softaculous apps installer, Cloudflare, Setup Python, Select PHP Version)<br>
+* Manage domain. (Zone editor, Addon domains, Subdomains, Redirects, Aliases)<br>
+* Add edit and update DNS records.(A AAAA CAA CNAME DMARC MX SRV TXT)<br>
+* Monitor metrics of your site and server. (Resource usage, Bandwidth, Raw Access, Visitor)<br>
+* Configure extra security layers. (SSL/TLS, Let's Encrypt, IP Blocker, SSH Access, Two-Factor Authentication)<br>
+* Create and manage mailing lists (Email Accounts, Forwarders, Autoresponders, Filtering spam, Track Delivery)<br>
+* Activate various Advanced features. (Cron jobs, Litespeed Web Cache Manager, Terminal, Track DNS
 
 
 
