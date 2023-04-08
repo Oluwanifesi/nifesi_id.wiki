@@ -7,7 +7,7 @@
 2. [What Can I Do in cPanel](#What-Can-I-Do-in-cPanel)
 3. [Is cPanel Free](#Is-cPanel-Free)
 4. [How Do I Login to cPanel](#How-Do-I-Login-to-cPanel)
-5. [My topic subtitle](#An-example-of-a-cPanel-Interface)
+5. [An example of a cPanel Interface](#An-example-of-a-cPanel-Interface)
  
 
 
@@ -36,8 +36,13 @@ Once you are on the cPanel login screen<be>
 * Enter your cPanel username in the Username text box.
 * Enter your password in the Password text box.
 * Click Log in. The cPanel Tools interface will appear.
-
 ![cPanel login page](https://github.com/Oluwanifesi/nifesi_id/blob/main/cPanelLogin.webp)
+
+# An example of a cPanel Interface
+
+![cpanel 1](https://github.com/Oluwanifesi/nifesi_id/blob/main/jupiter-tools-1.png) ![cpanel 2](https://github.com/Oluwanifesi/nifesi_id/blob/main/jupiter-tools.svg)
+
+
 
 [Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
 
