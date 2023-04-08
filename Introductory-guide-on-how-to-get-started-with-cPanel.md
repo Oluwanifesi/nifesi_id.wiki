@@ -30,6 +30,12 @@ Below are some actions you can do via cPanel:<br>
 # Is cPanel Free?
 cPanel is not free. However, after you have purchased a hosting plan from a hosting provider cPanel is included in your hosting plan at no extra cost
 
+# How Do I Login to cPanel?
+You can login to your cPanel using the address bar of your browser. Type in your website address followed by /cpanel after your website address. Accessing your cPanel would look like this https://yoursite.com/cpanel
+Once you are on the cPanel login screen
+Enter your cPanel username in the Username text box.
+Enter your password in the Password text box.
+Click Log in. The cPanel Tools interface will appear.
 
 
 [Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
