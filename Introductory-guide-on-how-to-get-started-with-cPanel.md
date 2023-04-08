@@ -3,8 +3,8 @@
 # Getting Started with cPanel <br><br><br>
 
 # Table of Contents
-1. [My Topic Title](#What-is-cPanel?)
-2. [My topic subtitle](#What-Can-I-Do-in-cPanel?)
+1. [What is cPanel](#What-is-cPanel)
+2. [What Can I Do in cPanel](#What-Can-I-Do-in-cPanel)
 3. [My topic subtitle](#Is-cPanel-Free?)
 4. [My topic subtitle](#How-Do-I-Log-In-to-cPanel?)
 5. [My topic subtitle](#An-example-of-a-cPanel-Interface)
