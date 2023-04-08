@@ -2,11 +2,13 @@
 ![cpanel](https://github.com/Oluwanifesi/nifesi_id/blob/main/CPanel_logo.svg.png)
 # Getting Started with cPanel <br><br><br>
 
-What is cPanel? <br>
-What Can I Do in cPanel? <br>
-Is cPanel Free? <br>
-How Do I Log In to cPanel? <br>
-An example of a cPanel Interface 
+# Table of Contents
+1. [My Topic Title](#What-is-cPanel?)
+2. [My topic subtitle](#What-Can-I-Do-in-cPanel?)
+3. [My topic subtitle](#Is-cPanel-Free?)
+4. [My topic subtitle](#How-Do-I-Log-In-to-cPanel?)
+5. [My topic subtitle](#An-example-of-a-cPanel-Interface)
+ 
 
 
 # What is cPanel?
