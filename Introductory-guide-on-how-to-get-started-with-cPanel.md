@@ -12,7 +12,7 @@
 
 
 # What is cPanel?
-cPanel is web hosting control panel software developed by cPanel, LLC. It provides a graphical interface and automation tools designed to simplify the process of hosting a website for the website owner or the "end user". 
+cPanel is web hosting control panel software developed by cPanel, LLC. It provides a graphical interface and automation tools designed to simplify the website hosting process for the website owner or the "end user". 
 cPanel allows you to publish websites, manage domains, organize web files, create email accounts, and more.
 
 # What Can I Do in cPanel?
@@ -39,10 +39,11 @@ Once you are on the cPanel login screen<be>
 ![cPanel login page](https://github.com/Oluwanifesi/nifesi_id/blob/main/cPanelLogin.webp)
 
 # An example of a cPanel Interface
+The cPanel interface is the hub of your cPanel user account and provides you with access to information and updates. The image example below is the cPanel Jupiter tool version for a user.
 
 ![cpanel 1](https://github.com/Oluwanifesi/nifesi_id/blob/main/jupiter-tools-1.png) ![cpanel 2](https://github.com/Oluwanifesi/nifesi_id/blob/main/jupiter-tools.svg)
 
 
 
-[Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
+You can contact me via email [Nifesi Idowu](mailto:oluwamifesi1@gmail.com)
 
