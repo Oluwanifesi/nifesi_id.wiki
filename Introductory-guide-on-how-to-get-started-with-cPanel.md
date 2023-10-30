@@ -35,7 +35,7 @@ You can login to your cPanel using the address bar of your browser. Type in your
 Once you are on the cPanel login screen<be>
 * Enter your cPanel username in the Username text box.
 * Enter your password in the Password text box.
-* Click Log in. The cPanel Tools interface will appear.
+* Click Log in. The cPanel Tools interface will appear. <br><br>
 ![cPanel login page](https://github.com/Oluwanifesi/nifesi_id/blob/main/cPanelLogin.webp)
 
 # An example of a cPanel Interface
