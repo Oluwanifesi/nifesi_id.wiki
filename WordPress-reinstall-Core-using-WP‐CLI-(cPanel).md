@@ -13,7 +13,7 @@ After this has been confirmed, you can see wp-cli can be used on your cPanel you
 
 For example, if you have an existing WordPress installation in your cPanel public_html, and you would like to replace your WordPress installation core files, Then go to public_html (or the alias www) or to a subdomain folder using the cd command for Change Directory Enter `cd public_html` this will open the public_html folder
 
-
+![wpcli](https://github.com/Oluwanifesi/nifesi_id/blob/main/wpcli2.png) <br>
 
 
 Let us proceed to replace or reinstall wp core files
