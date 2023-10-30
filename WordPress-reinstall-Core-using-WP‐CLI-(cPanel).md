@@ -33,6 +33,9 @@ Let us proceed to replace or reinstall wp core files
 This is the wp-cli command to download the core files while skipping the content folder (wp-content). The current version will be installed so this is the easiest method. This also means you can skip the step of finding the current version as described earlier.
 
 `wp core download --force --skip-content`
+<br><br>
+
+![wpcli](https://github.com/Oluwanifesi/nifesi_id/blob/main/wpcli3.png)
 
 
 # Summary 
