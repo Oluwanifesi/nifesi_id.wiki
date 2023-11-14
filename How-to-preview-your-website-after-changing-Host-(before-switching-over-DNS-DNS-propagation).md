@@ -1,4 +1,4 @@
-![wpcli](https://github.com/Oluwanifesi/nifesi_id/blob/main/wp-cli-logo-inverted.png)
+![wpcli](https://github.com/Oluwanifesi/nifesi_id/blob/main/dns.webp)
 # How to preview your website after changing Host <br><br>
 
 This can be used for any host type, either cPanel or Plesk 
